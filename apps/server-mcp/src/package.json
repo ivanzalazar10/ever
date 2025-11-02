@@ -22,17 +22,6 @@
     "bin": {
         "gauzy-mcp": "./main.js"
     },
-    "workspaces": {
-        "packages": [
-            "../../../dist/packages/mcp-server",
-            "../../../dist/packages/auth",
-            "../../../dist/packages/config",
-            "../../../dist/packages/contracts",
-            "../../../dist/packages/utils",
-            "../../../dist/packages/common",
-            "../../../dist/packages/constants"
-        ]
-    },
     "build": {
         "npmArgs": [
             "--production"
@@ -85,7 +74,6 @@
             "extendInfo": {}
         },
         "win": {
-            "publisherName": "Ever",
             "target": [
                 {
                     "target": "nsis",
